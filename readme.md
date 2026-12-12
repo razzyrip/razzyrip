@@ -1,40 +1,30 @@
-# 👋 Ahoj, jsem Libor Ripper
+# Libor Ripper
 
-👨‍💻 Fullstack vývojář | QA inženýr | Nadšenec do AI a automatizace
+**Konzultant & AI Engineer** · [liborripper.cz](https://www.liborripper.cz/)
 
----
-
-## 💼 O mně
-
-- 🧠 Pracuji s JavaScriptem, TypeScriptem, Scalou a automatizací testů
-- 🤖 Zaměřuji se na efektivní vývoj a testování webových a mobilních aplikací
-- 🧪 Vytvářím vlastní testovací frameworky (Playwright + Maestro)
-- 🔐 Zajímám se o AI, etický hacking a bezpečnost
-- 🛠 Baví mě ladit procesy, optimalizovat vývoj a zkoumat nové technologie
+> „Spojuji lidi s AI a starám se o systémovou kvalitu. Hledám a navrhuji řešení, která šetří čas a peníze, ale ne za cenu kvality.“
 
 ---
 
-## 🚀 Projekty
+## O mně
 
-| Projekt       | Popis |
-|--------------|-------|
-| **easyFE**    | Beta framework pro sjednocené testování webu a mobilních aplikací (Playwright + Maestro)|
-| ...          | Další projekty brzy přibudou... |
+K AI jsem se nedostal až s poslední vlnou — ještě před ní jsem navrhoval vlastní malé neuronové sítě pro interní systémy a roky se věnuji QA automatizaci. Držím se pravidla **KISS**: kde stačí obyčejný kód, AI nenasazuji; kde dává smysl, hlídám její spolehlivost, bezpečnost dat a reálný přínos.
 
----
+## Čemu se věnuji
 
-## 🧰 Technologie
+- **Lokální AI (On-Premise)** — provoz otevřených modelů na vlastním hardwaru bez cloudu a úniku dat
+- **AI integrace & ověřování** — vlastní MCP brány, řízení nákladů a kontrola výstupů deterministickým kódem
+- **QA & automatizace** — testovací architektura pro web, API i mobilní aplikace, samo-opravné testovací farmy a bezpečnostní testy
+- **Lidé & AI v praxi** — praktické propojení AI s každodenní prací bez zbytečné teorie
 
-`JavaScript` `TypeScript` `Scala` `Playwright` `Maestro`  
-`Appium` `Selenium` `Node.js` `Kotlin` `Swift` `SQL`
+## Skills & technologie
 
----
+- **AI & Infra:** `MCP` `LiteLLM` `vLLM` `llama.cpp` `Ollama` `Docker` `Linux` `PostgreSQL`
+- **QA & Security:** `Playwright` `Appium` `Maestro` `Selenium` `mitmproxy / DAST` `CI/CD`
+- **Dev:** `TypeScript` `JavaScript` `Python` `Scala` `Kotlin` `Swift` `Node.js` `SQL`
 
-## 📫 Kontakt
+## Kontakt
 
-- GitHub: [razzyrip](https://github.com/razzyrip)
-- E-mail: razzyripper@gmail.com
-
----
-
-> 🌱 Neustále se učím a experimentuju – rád propojuju testování, AI a vývoj do jednoho celku.
+- **Web:** [liborripper.cz](https://www.liborripper.cz/)
+- **LinkedIn:** [linkedin.com/in/libor-r-a548b115b](https://www.linkedin.com/in/libor-r-a548b115b/)
+- **E-mail:** razzyripper@gmail.com
